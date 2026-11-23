@@ -1,0 +1,18 @@
+:root {
+  --navy: #0B1220;       /* hero, footer, headings */
+  --blue: #2563EB;       /* buttons, cart */
+  --blue-dark: #1D4ED8;  /* text links */
+  --yellow: #FACC15;     /* promo bar, hero button (dark text) */
+  --bg-soft: #F1F5F9;    /* sections, search box */
+  --border: #E2E8F0;     /* card borders */
+  --muted: #475569;      /* body text */
+  --on-dark: #C5CEDF;    /* text on navy */
+  --panel: #16213A;      /* hero image box */
+  --line: #243049;       /* footer divider */
+  --white: #FFFFFF;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
