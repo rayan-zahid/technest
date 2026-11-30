@@ -317,6 +317,91 @@ font-weight: 600;
   padding: 10px;
 }
 
+/* warranty */
+.promises{
+background: var( --blue);
+color: var( --white);
+padding: 64px 0;
+}
+
+.promises-grid {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 32px;
+}
+
+.promises h3 {
+font-size: 20px;
+font-weight: 600;
+margin-bottom: 8px;
+}
+
+.promises h3 i {
+margin-right: 8px;
+}
+
+.promises p {
+color: var(--border);
+}
+
+/* newsletter */
+.newsletter {
+background: var( --bg-soft);
+padding: 64px 0;
+}
+
+.newsletter-inner {
+display: flex;
+flex-wrap: wrap;
+align-items: center;
+justify-content: space-between;
+gap: 32px;
+}
+
+.newsletter h2 {
+font-size: 32px;
+letter-spacing: -0.5px;
+margin-bottom: 8px;
+}
+
+.newsletter p {
+color: var( --muted);
+}
+.newsletter-form {
+display: flex;
+flex-wrap: wrap;
+align-items: flex-end;
+gap: 12px;
+flex: 1 1 400px;
+}
+
+.field {
+flex: 1 1 240px;
+display: flex;
+flex-direction: column;
+gap: 8px;
+}
+
+.field label {
+font-weight: 600;
+font-size: 14px;
+}
+
+.field input {
+min-height: 48px;
+padding: 0 16px;
+border: 1px solid var(--border);
+border-radius: 10px;
+font-family: var( --font-body);
+font-size: 15px;
+}
+.newsletter .btn{
+  background-color: var(--navy);
+  color: var(--white);
+  border-radius: 10px;
+  padding: 12px;
+}
+
 
 
 
@@ -363,12 +448,35 @@ max-width: 320px;
 
 
 /* responsive */
+@media (max-width: 1024px) {
+.product-grid {
+grid-template-columns: repeat(2, 1fr);
+}
+.category-grid {
+grid-template-columns: repeat(2, 1fr);
+}
+.promises-grid {
+grid-template-columns: repeat(2, 1fr);
+}
+.footer-grid {
+grid-template-columns: 1fr 1fr;
+}
+}
 @media (max-width:640px){
   .container{
     padding: 0 20px;
   }
+  .hero{
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
   .menu{
     gap: 16px;
+    padding-bottom: 10px;
+  }
+  .menu .cart{
+    flex-grow: 1;
+    text-align: center;
   }
   .footer-col{
     flex-direction: column;
@@ -381,7 +489,7 @@ max-width: 320px;
     flex: 0 0;
     display: block;
   }
-  .category-grid{
+  .category-grid,.category-grid,.promises-grid{
     grid-template-columns: 1fr;
   }
 }
