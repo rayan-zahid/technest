@@ -2,37 +2,170 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" href="./css/style.css">
-    <title>Volthub - Home</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/product.css">
+  <title>Volthub - Shop</title>
 </head>
 
 <body>
-    <div class="banner">
-            <p>Free delivery on orders over Rs. 700. Warranty on every device</p>
+  <div class="banner">
+    <p>Free delivery on orders over Rs. 700. Warranty on every device</p>
+  </div>
+  <header>
+
+    <nav class="navbar container">
+
+      <a href="./index.html" class="logo"><i class="fa-solid fa-bolt"></i>VoltHub</a>
+
+      <div class="searchbar">
+        <input type="search" placeholder="Search phones, laptops, audio">
+      </div>
+      <ul class="menu">
+        <li class="link"><a href="./index.html">Home</a></li>
+        <li class="link"><a href="./product.html" class="active">Products</a></li>
+        <li class="link"><a href="./about.html">About</a></li>
+        <li class="link"><a href="./contact.html">Contact</a></li>
+        <li class="link cart"><a href="#">Cart (0)</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-title">
+      <h1>All gadgets</h1>
+      <p>Filter by category and find the right device.</p>
+    </section>
+
+    <section class="shop">
+      <div class="filters">
+        <h2>Category</h2>
+        <label><input type="checkbox"> Phones</label>
+        <label><input type="checkbox"> Laptops</label>
+        <label><input type="checkbox"> Audio</label>
+        <label><input type="checkbox"> Wearables</label>
+        <label><input type="checkbox"> Gaming</label>
+        <label><input type="checkbox"> Accessories</label>
+
+        <h2>Max price</h2>
+        <input type="range" min="0" max="100" value="60">
+        <p class="price-note">Slide the bar to select price range</p>
+      </div>
+      <div class="product-area">
+        <div class="toolbar">
+          <p>Showing 8 products</p>
+          <div class="sort">
+            <label for="sort">Sort by</label>
+            <select id="sort">
+              <option>Featured</option>
+              <option>Price: low to high</option>
+              <option>Price: high to low</option>
+              <option>Newest</option>
+            </select>
+          </div>
         </div>
-    <header>
-        
-        <nav class="navbar container">
-    
-                <a href="./index.html" class="logo"><i class="fa-solid fa-bolt"></i>VoltHub</a>
-          
-            <div class="searchbar">
-                <input type="search" placeholder="Search phones, laptops, audio">
+        <div class="product-grid">
+          <!-- 1 -->
+          <div class="product-card">
+            <img src="https://placehold.co/400x400/F1F5F9/475569?text=Phone" alt="">
+            <div class="product-card-text">
+              <span class="product-category">Phones</span>
+              <h3>Volt Phone X</h3>
+              <p class="product-spec">specs here....</p>
+              <p class="product-price">Rs. 12,355</p>
             </div>
-            <ul class="menu">
-                <li class="link"><a href="./index.html">Home</a></li>
-                <li class="link"><a href="./product.html" class="active">Products</a></li>
-                <li class="link"><a href="./about.html">About</a></li>
-                <li class="link"><a href="./contact.html">Contact</a></li>
-                <li class="link cart"><a href="#">Cart (0)</a></li>
-            </ul>
-        </nav>
-    </header>
+            <a class="btn">Add to cart</a>
+          </div>
+          <!-- 2  -->
+          <div class="product-card">
+            <img src="https://placehold.co/400x400/F1F5F9/475569?text=Phone" alt="">
+            <div class="product-card-text">
+              <span class="product-category">Phones</span>
+              <h3>Volt Phone X</h3>
+              <p class="product-spec">specs here....</p>
+              <p class="product-price">Rs. 12,355</p>
+            </div>
+            <a href="" class="btn">Add to cart</a>
+          </div>
+          <!-- 3 -->
+          <div class="product-card">
+            <img src="https://placehold.co/400x400/F1F5F9/475569?text=Phone" alt="">
+            <div class="product-card-text">
+              <span class="product-category">Phones</span>
+              <h3>Volt Phone X</h3>
+              <p class="product-spec">specs here....</p>
+              <p class="product-price">Rs. 12,355</p>
+            </div>
+            <a href="" class="btn">Add to cart</a>
+          </div>
+          <!-- 4 -->
+          <div class="product-card">
+            <img src="https://placehold.co/400x400/F1F5F9/475569?text=Phone" alt="">
+            <div class="product-card-text">
+              <span class="product-category">Phones</span>
+              <h3>Volt Phone X</h3>
+              <p class="product-spec">specs here....</p>
+              <p class="product-price">Rs. 12,355</p>
+            </div>
+            <a href="" class="btn">Add to cart</a>
+          </div>
+          <!-- 5 -->
+          <div class="product-card">
+            <img src="https://placehold.co/400x400/F1F5F9/475569?text=Phone" alt="">
+            <div class="product-card-text">
+              <span class="product-category">Phones</span>
+              <h3>Volt Phone X</h3>
+              <p class="product-spec">specs here....</p>
+              <p class="product-price">Rs. 12,355</p>
+            </div>
+            <a href="" class="btn">Add to cart</a>
+          </div>
+          <!-- 6 -->
+          <div class="product-card">
+            <img src="https://placehold.co/400x400/F1F5F9/475569?text=Phone" alt="">
+            <div class="product-card-text">
+              <span class="product-category">Phones</span>
+              <h3>Volt Phone X</h3>
+              <p class="product-spec">specs here....</p>
+              <p class="product-price">Rs. 12,355</p>
+            </div>
+            <a href="" class="btn">Add to cart</a>
+          </div>
+          <!-- 7 -->
+          <div class="product-card">
+            <img src="https://placehold.co/400x400/F1F5F9/475569?text=Phone" alt="">
+            <div class="product-card-text">
+              <span class="product-category">Phones</span>
+              <h3>Volt Phone X</h3>
+              <p class="product-spec">specs here....</p>
+              <p class="product-price">Rs. 12,355</p>
+            </div>
+            <a href="" class="btn">Add to cart</a>
+          </div>
+          <!-- 8 -->
+          <div class="product-card">
+            <img src="https://placehold.co/400x400/F1F5F9/475569?text=Phone" alt="">
+            <div class="product-card-text">
+              <span class="product-category">Phones</span>
+              <h3>Volt Phone X</h3>
+              <p class="product-spec">specs here....</p>
+              <p class="product-price">Rs. 12,355</p>
+            </div>
+            <a href="" class="btn">Add to cart</a>
+          </div>
+
+
+        </div>
+
+      </div>
+    </section>
+  </main>
 
 
 
@@ -51,9 +184,7 @@
 
 
 
-
-
-    <footer class="site-footer">
+  <footer class="site-footer">
     <div class="container">
       <div class="footer-col">
         <div class="footer-brand">
