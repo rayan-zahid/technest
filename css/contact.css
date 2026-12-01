@@ -1,0 +1,113 @@
+:root {
+  --navy: #0B1220;
+  --blue: #2563EB;
+  --blue-dark: #1D4ED8;
+  --yellow: #FACC15;
+  --bg-soft: #F1F5F9;
+  --border: #E2E8F0;
+  --muted: #475569;
+  --on-dark: #C5CEDF;
+  --panel: #16213A;
+  --line: #243049;
+  --white: #FFFFFF;
+  --font-body: 'Inter', sans-serif;
+  --font-heading: 'Space Grotesk', sans-serif;
+}
+
+.page-title{
+    background-color: var(--navy);
+    color: var(--white);
+    padding: 60px;
+}
+.page-title h1{
+    margin-bottom: 12px;
+    font-size: 40px;
+}
+.page-title p{
+    color: var(--on-dark);
+    max-width: 600px;
+}
+.contact-section{
+    display: flex;
+    gap: 40px;
+    padding: 60px;
+    align-items: start;
+    justify-content: center;
+}
+.contact-form{
+    flex: 2;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 40px;
+}
+.contact-form h2{
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+.form-row{
+    display: flex;
+    gap: 20px;
+}
+.form-group{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+.form-group label{
+    font-weight: 600;
+    font-size: 14px;
+}
+.form-group input,
+.form-group select,
+.form-group textarea{
+    padding: 10px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-family: var(--font-body);
+    font-size: 14px;
+}
+.form-group textarea{
+    resize: vertical;
+}
+.send-btn{
+    background-color: var(--blue);
+    color: var(--white);
+    border: none;
+    padding: 15px;
+    border-radius: 10px;
+    font-family: var(--font-body);
+    cursor: pointer;
+    font-weight: 600;
+}
+.contact-info{
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 20px;
+}
+.info-card{
+    background-color: var(--bg-soft);
+    border-radius: 10px;
+    padding: 20px;
+}
+.info-card h3{
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+.info-card p{
+    color: var(--muted);
+}
+
+@media(max-width:900px){
+    .contact-section{
+        flex-direction: column;
+    }
+    .form-row{
+        flex-direction: column;
+    }
+    .contact-info{
+        width: 100%;
+    }
+}

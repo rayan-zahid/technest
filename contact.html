@@ -2,37 +2,101 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" href="./css/style.css">
-    <title>Volthub - Home</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/contact.css">
+  <title>Volthub - Home</title>
 </head>
 
 <body>
-    <div class="banner">
-            <p>Free delivery on orders over Rs. 700. Warranty on every device</p>
+  <div class="banner">
+    <p>Free delivery on orders over Rs. 700. Warranty on every device</p>
+  </div>
+  <header>
+
+    <nav class="navbar container">
+
+      <a href="./index.html" class="logo"><i class="fa-solid fa-bolt"></i>VoltHub</a>
+
+      <div class="searchbar">
+        <input type="search" placeholder="Search phones, laptops, audio">
+      </div>
+      <ul class="menu">
+        <li class="link"><a href="./index.html">Home</a></li>
+        <li class="link"><a href="./product.html">Products</a></li>
+        <li class="link"><a href="./about.html">About</a></li>
+        <li class="link"><a href="./contact.html" class="active">Contact</a></li>
+        <li class="link cart"><a href="#">Cart (0)</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <main>
+    <section class="page-title">
+      <h1>Contact support</h1>
+      <p>Need help choosing a device, tracking an order or claiming warranty? Tell us and we will reply.</p>
+    </section>
+
+    <section class="contact-section">
+      <form action="" class="contact-form">
+        <h2>Send us a message</h2>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Full name</label>
+            <input type="text" id="name" placeholder="Your name">
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="you@example.com">
+          </div>
         </div>
-    <header>
-        
-        <nav class="navbar container">
-    
-                <a href="./index.html" class="logo"><i class="fa-solid fa-bolt"></i>VoltHub</a>
-          
-            <div class="searchbar">
-                <input type="search" placeholder="Search phones, laptops, audio">
-            </div>
-            <ul class="menu">
-                <li class="link"><a href="./index.html">Home</a></li>
-                <li class="link"><a href="./product.html">Products</a></li>
-                <li class="link"><a href="./about.html">About</a></li>
-                <li class="link"><a href="./contact.html" class="active">Contact</a></li>
-                <li class="link cart"><a href="#">Cart (0)</a></li>
-            </ul>
-        </nav>
-    </header>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="topic">Topic</label>
+            <select id="topic">
+              <option>Product question</option>
+              <option>Order status</option>
+              <option>Warranty claim</option>
+              <option>Returns</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="order">Order number (optional)</label>
+            <input type="text" id="order" placeholder="[Order number]">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" placeholder="How can we help?"></textarea>
+        </div>
+
+        <button type="submit" class="send-btn">Send message</button>
+      </form>
+      <div class="contact-info">
+        <div class="info-card">
+          <h3>Email</h3>
+          <p>[Email address]</p>
+        </div>
+        <div class="info-card">
+          <h3>Phone</h3>
+          <p>[Phone number]</p>
+        </div>
+        <div class="info-card">
+          <h3>Store and hours</h3>
+          <p>[Street, city]</p>
+          <p>[Days and hours]</p>
+        </div>
+      </div>
+    </section>
+  </main>
 
 
 
@@ -50,10 +114,7 @@
 
 
 
-
-
-
-    <footer class="site-footer">
+  <footer class="site-footer">
     <div class="container">
       <div class="footer-col">
         <div class="footer-brand">
