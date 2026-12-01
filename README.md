@@ -1,2 +1,2 @@
-# volthub
-VoltHub is an online electronics store.
+# TechNest
+TechNest is an online electronics store.
