@@ -1,0 +1,141 @@
+:root {
+    --navy: #0B1220;
+    --blue: #2563EB;
+    --blue-dark: #1D4ED8;
+    --yellow: #FACC15;
+    --bg-soft: #F1F5F9;
+    --border: #E2E8F0;
+    --muted: #475569;
+    --on-dark: #C5CEDF;
+    --panel: #16213A;
+    --line: #243049;
+    --white: #FFFFFF;
+    --font-body: 'Inter', sans-serif;
+    --font-heading: 'Space Grotesk', sans-serif;
+}
+
+.about-hero {
+    background-color: var(--navy);
+    color: var(--white);
+    padding: 60px;
+}
+
+.about-hero h1 {
+    font-size: 44px;
+    margin-bottom: 12px;
+}
+
+.about-hero p {
+    color: var(--on-dark);
+    max-width: 600px;
+    line-height: 1.6;
+}
+
+.story {
+    display: flex;
+    align-items: center;
+    gap: 48px;
+    padding: 60px;
+    background-color: var(--white);
+}
+
+.story img {
+    width: 50%;
+    border-radius: 24px;
+}
+
+.story-text {
+    flex: 1;
+}
+
+.story-text h2 {
+    font-size: 34px;
+    margin-bottom: 16px;
+}
+
+.story-text p {
+    color: var(--muted);
+    line-height: 1.7;
+    margin-bottom: 14px;
+}
+
+.why {
+    padding: 60px;
+    background-color: var(--bg-soft);
+}
+
+.why h2,
+.team h2 {
+    font-size: 34px;
+    margin-bottom: 28px;
+}
+
+.why-grid {
+    display: flex;
+    gap: 24px;
+}
+
+.why-card {
+    flex: 1;
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 32px;
+}
+
+.why-card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.why-card p {
+    color: var(--muted);
+    line-height: 1.6;
+}
+
+.team {
+    padding: 20px 60px 70px;
+}
+
+.team-grid {
+    display: flex;
+    gap: 24px;
+}
+
+.member {
+    flex: 1;
+}
+
+.member h3 {
+    font-size: 18px;
+    margin-bottom: 4px;
+}
+
+.member p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+@media (max-width: 900px) {
+
+    .about-hero,
+    .story,
+    .why,
+    .team {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .story {
+        flex-direction: column;
+    }
+
+    .story img {
+        width: 100%;
+    }
+
+    .why-grid,
+    .team-grid {
+        flex-direction: column;
+    }
+}

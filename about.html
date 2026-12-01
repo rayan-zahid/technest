@@ -2,58 +2,95 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" href="./css/style.css">
-    <title>Volthub - Home</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/about.css">
+  <title>Volthub - Home</title>
 </head>
 
 <body>
-    <div class="banner">
-            <p>Free delivery on orders over Rs. 700. Warranty on every device</p>
+  <div class="banner">
+    <p>Free delivery on orders over Rs. 700. Warranty on every device</p>
+  </div>
+  <header>
+
+    <nav class="navbar container">
+
+      <a href="./index.html" class="logo"><i class="fa-solid fa-bolt"></i>VoltHub</a>
+
+      <div class="searchbar">
+        <input type="search" placeholder="Search phones, laptops, audio">
+      </div>
+      <ul class="menu">
+        <li class="link"><a href="./index.html">Home</a></li>
+        <li class="link"><a href="./product.html">Products</a></li>
+        <li class="link"><a href="./about.html" class="active">About</a></li>
+        <li class="link"><a href="./contact.html">Contact</a></li>
+        <li class="link cart"><a href="#">Cart (0)</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="about-hero">
+      <h1>About VoltHub</h1>
+      <p>[One sentence on what VoltHub sells and who it is for.]</p>
+    </section>
+
+    <section class="story">
+      <img src="https://placehold.co/600x400?text=Store+Photo" alt="VoltHub store">
+      <div class="story-text">
+        <h2>Our story</h2>
+        <p>[Two or three sentences on how VoltHub started.]</p>
+        <p>[One or two sentences on how you pick the devices you sell.]</p>
+      </div>
+    </section>
+
+    <section class="why">
+      <h2>Why shop with us</h2>
+      <div class="why-grid">
+        <div class="why-card">
+          <h3>Genuine products</h3>
+          <p>[How you source and verify devices.]</p>
         </div>
-    <header>
-        
-        <nav class="navbar container">
-    
-                <a href="./index.html" class="logo"><i class="fa-solid fa-bolt"></i>VoltHub</a>
-          
-            <div class="searchbar">
-                <input type="search" placeholder="Search phones, laptops, audio">
-            </div>
-            <ul class="menu">
-                <li class="link"><a href="./index.html">Home</a></li>
-                <li class="link"><a href="./product.html">Products</a></li>
-                <li class="link"><a href="./about.html" class="active">About</a></li>
-                <li class="link"><a href="./contact.html">Contact</a></li>
-                <li class="link cart"><a href="#">Cart (0)</a></li>
-            </ul>
-        </nav>
-    </header>
+        <div class="why-card">
+          <h3>Clear specs</h3>
+          <p>[How you present specs and comparisons.]</p>
+        </div>
+        <div class="why-card">
+          <h3>After-sales care</h3>
+          <p>[Warranty and support details.]</p>
+        </div>
+      </div>
+    </section>
 
+    <section class="team">
+      <h2>The team</h2>
+      <div class="team-grid">
+        <div class="member">
+          <h3>[Member 1 name]</h3>
+          <p>[Role, e.g. Home page and styling]</p>
+        </div>
+        <div class="member">
+          <h3>[Member 2 name]</h3>
+          <p>[Role, e.g. Products page]</p>
+        </div>
+        <div class="member">
+          <h3>[Member 3 name]</h3>
+          <p>[Role, e.g. Contact page and docs]</p>
+        </div>
+      </div>
+    </section>
 
+  </main>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    <footer class="site-footer">
+  <footer class="site-footer">
     <div class="container">
       <div class="footer-col">
         <div class="footer-brand">
