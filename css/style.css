@@ -543,7 +543,8 @@ header {
     flex: 0 0;
     display: block;
   }
-
+}
+@media(max-width:650px){
   .product-grid,
   .category-grid,
   .promises-grid {
