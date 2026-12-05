@@ -104,6 +104,9 @@
 
 .member {
     flex: 1;
+    border: 1px solid var(--border);
+    padding: 10px;
+    border-radius: 10px;
 }
 
 .member h3 {
