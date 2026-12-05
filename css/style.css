@@ -544,7 +544,7 @@ header {
     display: block;
   }
 
-  .category-grid,
+  .product-grid,
   .category-grid,
   .promises-grid {
     grid-template-columns: 1fr;
