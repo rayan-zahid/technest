@@ -112,7 +112,9 @@ technest/
 │   ├── products.css     (Products page styles)
 │   ├── about.css        (About page styles)
 │   └── contact.css      (Contact page styles)
-├── images/              (product, hero, team and logo images)
+├── assets/             
+|   ├── images/              (product, hero, team and logo images)
+|   ├── screenshots/              (screenshots of website)
 └── README.md
 ```
 
