@@ -9,10 +9,12 @@ TechNest is a multi-page static e-commerce website for an online gadgets and ele
 ---
 
 ## Group Members
-Muhammad Rayan Zahid
-Umer Bin Abdul Aziz
-Hijab Munir
 
+| Name | GitHub |LinkedIn |
+| --- | --- |--- |
+| Muhammad Rayan Zahid | @rayan-zahid |[LinkedIn](www.linkedin.com/in/rayan-zahid-ab0673405)
+| Umer Bin Abdul Aziz | @umarbinaziz |[LinkedIn](https://www.linkedin.com/in/muhammad-umar-0a8069454/)
+| Hijab Munir | @HijabMunir |
 ---
 
 ## Project Description
@@ -130,7 +132,6 @@ technest/
 
 ## Screenshots
 
-Add your screenshots to a `screenshots/` folder and these links will display them.
 
 | Home | Products |
 |---|---|
