@@ -12,9 +12,9 @@ TechNest is a multi-page static e-commerce website for an online gadgets and ele
 
 | Name | GitHub |LinkedIn |
 | --- | --- |--- |
-| Muhammad Rayan Zahid | @rayan-zahid |[LinkedIn](www.linkedin.com/in/rayan-zahid-ab0673405)
+| Muhammad Rayan Zahid | @rayan-zahid |[LinkedIn](https://www.linkedin.com/in/rayan-zahid-ab0673405)
 | Umer Bin Abdul Aziz | @umarbinaziz |[LinkedIn](https://www.linkedin.com/in/muhammad-umar-0a8069454/)
-| Hijab Munir | @HijabMunir |
+| Hijab Munir | @HijabMunir |[LinkedIn](https://www.linkedin.com/in/hijab-munir-267614454/)
 ---
 
 ## Project Description
@@ -112,7 +112,9 @@ technest/
 │   ├── products.css     (Products page styles)
 │   ├── about.css        (About page styles)
 │   └── contact.css      (Contact page styles)
-├── images/              (product, hero, team and logo images)
+├── assets/             
+|   ├── images/              (product, hero, team and logo images)
+|   ├── screenshots/              (screenshots of website)
 └── README.md
 ```
 
